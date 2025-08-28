@@ -1,0 +1,279 @@
+/* Why Us Page Styles */
+
+/* Why Us Sections */
+.why-us-sections {
+  margin-top: 40px;
+}
+
+.why-section {
+  margin-bottom: 80px;
+}
+
+.why-section .section-title {
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--apple-text);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+[data-theme="dark"] .why-section .section-title {
+  color: var(--dark-text);
+}
+
+/* Stats Section */
+.stats-section {
+  background: linear-gradient(135deg, var(--apple-blue) 0%, #5856d6 100%);
+  color: white;
+  padding: 80px 20px;
+  border-radius: 20px;
+  margin: 80px 0;
+  text-align: center;
+}
+
+.stats-section .section-title {
+  color: white;
+  margin-bottom: 60px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 32px 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-number {
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  color: #ffd700;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 1rem;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+/* Enhanced Feature Grid for Why Us */
+.why-section .feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.why-section .feature-card {
+  background: white;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme="dark"] .why-section .feature-card {
+  background: var(--dark-surface);
+  border: 1px solid var(--dark-border);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.why-section .feature-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, var(--apple-blue), #5856d6);
+}
+
+.why-section .feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="dark"] .why-section .feature-card:hover {
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+}
+
+.why-section .feature-title {
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--apple-text);
+  margin-bottom: 16px;
+}
+
+[data-theme="dark"] .why-section .feature-title {
+  color: var(--dark-text);
+}
+
+.why-section .feature-description {
+  color: var(--apple-gray);
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+[data-theme="dark"] .why-section .feature-description {
+  color: var(--dark-secondary-text);
+}
+
+/* CTA Section for Why Us */
+.why-us-sections .cta-section {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+  padding: 60px 40px;
+  border-radius: 20px;
+  text-align: center;
+  margin-top: 80px;
+}
+
+.why-us-sections .cta-section h2 {
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.why-us-sections .cta-section p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 32px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.why-us-sections .cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.why-us-sections .btn-primary {
+  background: white;
+  color: #28a745;
+  padding: 16px 32px;
+  border-radius: 12px;
+  font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.why-us-sections .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.3);
+  text-decoration: none;
+  color: #28a745;
+}
+
+.why-us-sections .btn-outline {
+  background: transparent;
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  padding: 16px 32px;
+  border-radius: 12px;
+  font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.why-us-sections .btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+  text-decoration: none;
+  color: white;
+}
+
+/* Section Spacing */
+.why-section:first-child {
+  margin-top: 0;
+}
+
+/* Trust Icons for specific sections */
+.why-section[data-section="trust"] .feature-card::before {
+  background: linear-gradient(135deg, #28a745, #20c997);
+}
+
+.why-section[data-section="experience"] .feature-card::before {
+  background: linear-gradient(135deg, #ff6b6b, #feca57);
+}
+
+.why-section[data-section="value"] .feature-card::before {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.why-section[data-section="innovation"] .feature-card::before {
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+}
+
+.why-section[data-section="quality"] .feature-card::before {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.why-section[data-section="sustainability"] .feature-card::before {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .stat-number {
+    font-size: 2.5rem;
+  }
+  
+  .why-section .feature-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .why-us-sections .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .why-us-sections .cta-section h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stat-card {
+    padding: 24px 16px;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+}

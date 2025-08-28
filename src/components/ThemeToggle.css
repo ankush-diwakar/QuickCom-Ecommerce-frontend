@@ -1,0 +1,74 @@
+/* Apple-inspired Theme Toggle */
+.theme-toggle {
+  position: relative;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] .theme-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.toggle-track {
+  width: 52px;
+  height: 32px;
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  position: relative;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="dark"] .toggle-track {
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.toggle-thumb {
+  width: 28px;
+  height: 28px;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.toggle-thumb.dark {
+  transform: translateX(20px);
+  background-color: #1d1d1f;
+}
+
+.toggle-icon {
+  font-size: 14px;
+  line-height: 1;
+  filter: grayscale(0.2);
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover .toggle-icon {
+  filter: grayscale(0);
+  transform: scale(1.1);
+}
+
+/* Focus states for accessibility */
+.theme-toggle:focus {
+  outline: none;
+}
+
+.theme-toggle:focus-visible {
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.3);
+}

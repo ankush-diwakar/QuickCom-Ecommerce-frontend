@@ -1,0 +1,149 @@
+
+@import './fonts.css';
+
+/* Apple-inspired font stack and global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Premium design color palette */
+:root {
+  /* Light mode colors */
+  --background-color: #ffffff;
+  --text-color: #1a1a1a;
+  --text-secondary: #6b7280;
+  --card-background: #ffffff;
+  --border-color: #e5e7eb;
+  --hover-color: #f9fafb;
+  
+  /* Apple-inspired colors (legacy) */
+  --apple-blue: #007aff;
+  --apple-gray: #8e8e93;
+  --apple-light-gray: #f2f2f7;
+  --apple-dark: #1d1d1f;
+  --apple-text: #1d1d1f;
+  
+  /* Dark mode colors */
+  --dark-background: #000000;
+  --dark-surface: #1c1c1e;
+  --dark-text: #ffffff;
+  --dark-secondary-text: #a1a1a6;
+  --dark-blue: #0a84ff;
+  --dark-light-gray: #2c2c2e;
+  --dark-border: rgba(255, 255, 255, 0.1);
+}
+
+/* Dark mode overrides */
+[data-theme="dark"] {
+  --background-color: #000000;
+  --text-color: #ffffff;
+  --text-secondary: #a1a1a6;
+  --card-background: #1a1a1a;
+  --border-color: #2a2a2a;
+  --hover-color: #1f1f1f;
+}
+
+body {
+  font-family: 'SF Pro Text', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-weight: 400;
+}
+
+/* Dark mode body styles */
+[data-theme="dark"] body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'SF Pro Display', 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-color);
+  transition: color 0.3s ease;
+  letter-spacing: -0.02em;
+}
+
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] h5,
+[data-theme="dark"] h6 {
+  color: var(--text-color);
+}h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+p {
+  font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--apple-text);
+  transition: color 0.3s ease;
+  font-weight: 400;
+}
+
+.dark-mode p {
+  color: var(--dark-text);
+}
+
+/* Navigation and buttons */
+nav {
+  font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+button {
+  font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 500;
+}
+
+/* Form elements */
+input, textarea, select {
+  font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+/* Links */
+a {
+  font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--apple-blue);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 400;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.dark-mode a {
+  color: var(--dark-blue);
+}
+
+/* Lists */
+ul, ol {
+  font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
