@@ -99,7 +99,7 @@ Make sure you have the following installed:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/quickcom-ecommerce.git
+   https://github.com/ankush-diwakar/QuickCom-Ecommerce-frontend.git
    cd quickcom-ecommerce
    ```
 
